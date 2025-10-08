@@ -1,0 +1,276 @@
+body {
+  margin: 0;
+}
+.container {
+  max-width: 1140px;
+  margin: auto;
+}
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo p {
+  font-size: 28px;
+  font-weight: bold;
+}
+.links a {
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact button {
+  padding: 10px 30px;
+  border: none;
+  color: white;
+  background-color: orange;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.contact i {
+  display: none;
+}
+/* Banner */
+.banner {
+  display: flex;
+  align-items: center;
+}
+.banner img {
+  width: 100%;
+}
+.banner .left {
+  padding: 0 30px;
+  flex: 50%;
+}
+.banner .right {
+  padding: 0 30px;
+  flex: 50%;
+}
+.banner h1 {
+  font-size: 60px;
+  margin-bottom: 0;
+}
+.banner p {
+  font-size: 20px;
+}
+.banner button {
+  padding: 10px 30px;
+  border: none;
+  color: white;
+  background-color: black;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+/* Standard Curriculum */
+.curriculum {
+  background-image: url("./assets/bg.png");
+}
+
+.curriculum h1 {
+  text-align: center;
+  padding: 20px;
+}
+.curriculum .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+.curriculum .cards a {
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.curriculum .card1,
+.curriculum .card2,
+.curriculum .card3 {
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.5);
+}
+.curriculum .card1 {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(172, 219, 238) 0%,
+    white 20%
+  );
+}
+.curriculum .card2 {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(248, 207, 129) 0%,
+    white 20%
+  );
+}
+.curriculum .card3 {
+  background-image: linear-gradient(to bottom, #9390ec 0%, white 20%);
+}
+.curriculum .navigation {
+  padding: 5px 10px;
+  background-color: orange;
+  color: white;
+  font-weight: 900;
+  border-radius: 50%;
+}
+/* Our Stories */
+.stories {
+  background-image: url("./assets/bg.png"),
+    linear-gradient(to top, rgb(247, 230, 200) 0%, white 100%);
+  padding-bottom: 50px;
+}
+.stories h1 {
+  text-align: center;
+  padding: 20px;
+}
+.story {
+  display: grid;
+  /* grid-template-columns: auto auto auto; */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 10px;
+}
+.img {
+  position: relative;
+}
+.img img {
+  width: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.img button {
+  position: absolute;
+  bottom: -15px;
+  left: 15px;
+  padding: 10px 30px;
+  border: none;
+  color: white;
+  background-color: #95b226;
+  font-size: 16px;
+  border-radius: 40px;
+}
+.story > div {
+  border-radius: 20px;
+  background-color: white;
+  min-width: 0%;
+}
+.story h2 {
+  padding-right: 150px;
+  padding-left: 20px;
+  margin: 50px 0px;
+}
+.story h3 {
+  padding: 20px 30px;
+}
+.story p {
+  padding: 20px;
+}
+.story .story1 {
+  grid-row: 1 / span 2;
+  grid-column: 1 / span 2;
+}
+#button {
+  padding: 10px 40px;
+  border: none;
+  color: white;
+  background-color: black;
+  font-size: 16px;
+  border-radius: 10px;
+  display: block;
+  margin: 70px auto;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #01acfd;
+  color: white;
+  padding: 50px;
+}
+.content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  justify-content: center;
+}
+.content > div {
+  padding-left: 20px;
+}
+.content .col1 {
+  grid-column: 1 / span 2;
+  padding-right: 50px;
+}
+.col2 ul {
+  margin: 0px;
+  padding: 0px;
+}
+.col2 ul li {
+  text-decoration: none;
+  list-style: none;
+}
+.col1 img {
+  background-color: white;
+  padding: 5px;
+  border-radius: 5px;
+  height: 60px;
+}
+.col1 h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* responsive */
+
+@media screen and (max-width: 800px) {
+  .content,
+  .curriculum .cards {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .banner {
+    text-align: center;
+    flex-direction: column;
+    flex-direction: column-reverse;
+  }
+
+  .story {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .content .col1 {
+    grid-column: 1 / span 1;
+    padding-right: 50px;
+  }
+  .story .story1 {
+    display: none;
+  }
+  .nav {
+    border: 1px solid orange;
+    margin: 10px;
+    padding: 5px;
+  }
+  .logo p {
+    display: none;
+  }
+  .links a {
+    display: none;
+  }
+
+  .contact button {
+    display: none;
+  }
+  .contact i {
+    display: block;
+    font-size: 30px;
+  }
+}
